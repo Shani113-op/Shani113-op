@@ -1,30 +1,52 @@
-[![MasterHead allign="center"](https://previews.123rf.com/images/monsitj/monsitj2005/monsitj200500032/147649194-programming-code-abstract-technology-background-of-software-developer-and-computer-script-banner-3d-.jpg)](https://rishavchanda.io)
-<h1 align="center">Hi 👋, I'm Shani Sharma</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Shani113-op&label=Profile%20views&color=0e75b6&style=flat" alt="Shani113-op" /> </p>
-<img align="right" alt="Coding" width="400" src="https://cdn.filestackcontent.com/efbSR18hT5uRKuo0zoMA">
+<h1 align="center">Shani Sharma</h1>
+<p align="center"><strong>Full Stack Developer · React / Next.js · Node.js · AI Integration</strong></p>
+<p align="center">Mumbai, India · M.Tech in Computer Engineering · Open to developer opportunities</p>
 
-- 🔭 I’m currently working on [FoodCode-Food Delivery](https://github.com/Shani113-op/FoodCode)
-
-- 🌱 I’m currently learning **Python**
-
-Created content by Patil Sir 
-
-- 💬 Ask me about **HTML, CSS, JavaScript,ReactJS, C, Java, Python, NodeJS, ExpressJS**
-
-- 📫 How to reach me **shaneesharma33@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="[https://linkedin.com/in/Shani Sharma](https://www.linkedin.com/in/shani-sharma-b8a3b425a/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Shani Sharma" height="30" width="40" /></a>
-<a href="https://fb.com/Surya Dora" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Surya Dora" height="30" width="40" /></a>
-<a href="https://instagram.com/khiladi_0507" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="khiladi_0507" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shani-sharma-b8a3b425a/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:shaneesharma33@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Shani113-op?tab=repositories">Repositories</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <img src="https://www.arcskill.com/v2/static/images/courses/1600413021_-_html.jpg" alt="HTML" width="40"> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Shani113-op&show_icons=true&locale=en&layout=compact" alt="Shani113-op" /></p>
+### About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Shani113-op&show_icons=true&locale=en" alt="Shani113-op" /></p>
+I'm a Full Stack Developer with over a year of professional experience building web applications and integrating AI capabilities. My work spans responsive frontend development, REST APIs, backend business logic, and database design.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Shani113-op&" alt="Shani113-op" /></p>
+I enjoy turning real-world requirements into maintainable applications, with an emphasis on clear architecture, reliable data handling, and a practical user experience.
+
+- **Frontend:** Component-based interfaces, responsive layouts, and API integration.
+- **Backend:** REST APIs, routing, business logic, authentication, and database relationships.
+- **AI:** Retrieval-augmented generation (RAG), LLM integration, and machine learning.
+- **Research:** Deep learning and explainable AI for heart-sound abnormality detection using phonocardiogram signals.
+
+### Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs |
+| Databases | MongoDB, MySQL, PostgreSQL, Supabase |
+| AI & machine learning | Python, RAG, LLMs, LangChain, OpenAI APIs |
+| Development tools | Git, GitHub, Docker, Postman |
+
+### Featured projects
+
+| Project | Overview | Stack |
+| --- | --- | --- |
+| [MyloNex Lite](https://github.com/Shani113-op/mylonex-lite) | B2B textile sourcing demo with product discovery, RFQs, supplier quotations, and buyer/supplier workflows. | Next.js, TypeScript, Tailwind CSS, Supabase |
+| [Salon Appointment Demo](https://github.com/Shani113-op/salon-concord-demo) | Appointment booking and cancellation demo with duplicate-slot handling, REST API validation, and automated browser and API tests. | React, Vite, Express, Playwright |
+| [AI College Chatbot](https://github.com/Shani113-op/AI-College-Chatbot) | College information chatbot project exploring natural language processing and retrieval-augmented generation. | Python, Flask, NLTK, ChromaDB |
+| [BookBuddy](https://github.com/Shani113-op/BookBuddy) | Book recommendation project exploring user ratings and similarity-based recommendations. | Python, Jupyter Notebook |
+
+### Education
+
+- **M.Tech, Computer Engineering** — Dr. D. Y. Patil Deemed to be University, RAIT, Navi Mumbai (pursuing)
+- **B.E., Information Technology** — 2025 · CGPA: 8.31/10
+
+### Let's connect
+
+I'm open to **Full Stack Developer, Frontend Developer, and Backend Developer** opportunities, including roles that involve AI integration.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/shani-sharma-b8a3b425a/) · [Send an email](mailto:shaneesharma33@gmail.com)
